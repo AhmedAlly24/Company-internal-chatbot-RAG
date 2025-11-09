@@ -1,0 +1,25 @@
+{
+  "name": ".",
+  "module": "index.js",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@langchain/community": "^1.0.0",
+    "@langchain/core": "^1.0.1",
+    "@langchain/google-genai": "^1.0.0",
+    "@langchain/openai": "^1.0.0",
+    "@langchain/pinecone": "^1.0.0",
+    "@langchain/textsplitters": "^1.0.0",
+    "@pinecone-database/pinecone": "^6.1.2",
+    "canvas": "^3.2.0",
+    "groq-sdk": "^0.34.0",
+    "langchain": "^1.0.1",
+     "pdf-parse": "^1.1.1"
+  }
+}
